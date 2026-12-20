@@ -1,0 +1,12 @@
+{
+  "name": "git-delivery",
+  "displayName": "Git Delivery",
+  "description": "Unified 3-skill workflow for backlog-linked specs (M#-F#), repository-abbreviated Conventional Commits, and evidence-based GitHub PR & release delivery.",
+  "version": "1.0.0",
+  "repository": "https://github.com/Oeubx/git-delivery",
+  "suggestedPrompts": [
+    "Initialize backlogs for this project",
+    "Draft a commit for my current changes",
+    "Create an evidence-based PR to development"
+  ]
+}

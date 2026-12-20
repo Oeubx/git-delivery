@@ -1,0 +1,15 @@
+{
+  "repo_abbreviation": "AUTO",
+  "unified_pr_prefix": null,
+  "backlog_reference_path": "docs/backlogs/COMMIT_REFERENCE.md",
+  "commit_tense": "imperative",
+  "branching_model": {
+    "selected": "gitflow-3tier",
+    "options": ["gitflow-3tier", "simple-main"],
+    "development_branch": "development",
+    "staging_branch": "staging",
+    "production_branches": ["main", "master"]
+  },
+  "require_explicit_commit_confirmation": true,
+  "last_updated": "DEFAULT"
+}
